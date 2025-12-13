@@ -1,0 +1,10 @@
+﻿global using Carter;
+global using Mapster;
+global using MediatR;
+global using Marten;
+global using FluentValidation;
+global using Catalog.Api.Model;
+global using BuildingBlocks.CQRS;
+global using Catalog.Api.Exceptions;
+global using BuildingBlocks.Behaviors;
+global using BuildingBlocks.Exceptions.Handlers;

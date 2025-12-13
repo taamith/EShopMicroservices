@@ -1,1 +1,13 @@
-<Solution />
+<Solution>
+  <Folder Name="/BuildingBlocks/">
+    <Project Path="BuildingBlocks/BuildingBlocks.csproj" Id="c9d7c7b5-136e-4d29-b67a-8f4ea99c052b" />
+  </Folder>
+  <Folder Name="/Services/" />
+  <Folder Name="/Services/Basket/" />
+  <Folder Name="/Services/Catalog/">
+    <Project Path="Services/Catalog/Catalog.Api/Catalog.Api.csproj" Id="39415714-97f5-4016-b7eb-c984ea54c858" />
+  </Folder>
+  <Project Path="docker-compose.dcproj">
+    <Build />
+  </Project>
+</Solution>
